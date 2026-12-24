@@ -1,0 +1,64 @@
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(252, 247, 240);
+    color:black; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+h2 {
+    margin: 0 0 8px 0;
+    color: #000000;
+}
+
+.menu{
+    background: #fdf6b8;
+    text-align: center;
+    border: 3px solid rgb(248, 185, 133);
+    border-radius: 10px;
+    padding: 50px;
+    width: 100%;
+    max-width: 360px;
+    /* height: 300px; */
+    text-align: center;
+    margin: 0 auto;
+}
+
+.menu-list{
+    /* font-size: 600; */
+    padding: 0;
+    margin: 0 0 25px 0;
+    text-align: left;
+}
+
+.menu-list li{
+    display: flex;
+    justify-content: space-between;
+    padding: 9px 0;
+    border-bottom: 1px solid #f8e853;
+    font-size: 1.2rem;
+}
+
+button{
+    background-color: #3182ce;
+    color:rgb(255, 255, 255);
+    border: none;
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 6px;
+    transition: background-color 0.1s ease;
+}
+
+button:hover{
+    background-color: #2b7199;
+}
+
+.receipt-box{
+    background-color: #f8e853;
+}

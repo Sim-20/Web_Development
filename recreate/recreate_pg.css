@@ -1,0 +1,183 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #1a202c;
+    background-color: #ffffff;
+}
+
+/* Master Side-by-Side Flex Split Container */
+.split-container {
+    display: flex;
+    min-height: 100vh;
+    flex-wrap: wrap;
+}
+
+/* Left pane marketing branding */
+.left-pane {
+    flex: 1 1 450px;
+    padding: 60px 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 50px;
+}
+
+.main-title {
+    font-size: 2.6rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 20px 0;
+    letter-spacing: -0.5px;
+}
+
+.main-subtitle {
+    font-size: 1.05rem;
+    color: #4a5568;
+    margin: 0 0 40px 0;
+    max-width: 460px;
+}
+
+/* Feature Item Row Alignment Grid */
+.feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center; /* Aligns icons directly on center with header text */
+    gap: 16px;
+}
+
+.icon-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background-color: #f7fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.feature-heading {
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: #1a202c;
+}
+
+.feature-desc {
+    font-size: 0.9rem;
+    color: #718096;
+    margin-top: 2px;
+}
+
+/* Right side center login area */
+.right-pane {
+    flex: 1 1 450px;
+    background-color: #f7fafc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.login-card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 400px;
+    padding: 40px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.login-card h2 {
+    font-size: 1.8rem;
+    margin: 0 0 6px 0;
+}
+
+.login-subtitle {
+    font-size: 0.9rem;
+    color: #718096;
+    margin: 0 0 24px 0;
+}
+
+/* Text Fields configuration */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.label-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+}
+
+label {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.forgot-link {
+    font-size: 0.85rem;
+    color: #b7791f;
+    text-decoration: none;
+}
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.field-icon {
+    position: absolute;
+    left: 12px;
+    color: #a0aec0;
+}
+
+input {
+    width: 100%;
+    padding: 12px 12px 12px 38px;
+    font-size: 1rem;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #1a202c;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.card-footer {
+    display: flex;
+    gap: 8px;
+    margin-top: 30px;
+    font-size: 0.8rem;
+    color: #718096;
+}
+
+/* Responsive adjustment for portable screens */
+@media (max-width: 768px) {
+    .left-pane { padding: 40px 24px; }
+    .main-title { font-size: 2rem; }
+}

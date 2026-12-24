@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Ordering System</title>
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+
+    <div class="menu">
+        <h2>What would you like today?</h2>
+        <p>Click the button below to place order!</p>
+        <ol class = "menu-list">
+            <li><span>1. Butter Naan</span> ₹55</li>
+            <li><span>2. Masala Dosa</span> ₹90</li>
+            <li><span>3. Veg Biryani</span> ₹120</li>
+            <li><span>4. Jeera Rice</span> ₹140</li>
+            <li><span>5. Dal Tadka</span> ₹160</li>
+        </ol>
+        <button onclick="placeOrder()">Order Food</button>
+
+        <div id="receipt-box" style="display: none"></div>
+    </div>
+
+    <script src="menu.js"></script>
+</body>
+</html>
